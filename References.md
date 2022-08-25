@@ -31,6 +31,7 @@ There are not THAT many actual client implementations, most of them are wrappers
 | Apache Kafka Documentation -- Messages | <https://kafka.apache.org/documentation/#messages> |
 | Kafka Protocol Guide                   | <https://kafka.apache.org/protocol>                |
 
+## KIPs
 KIPs (Kafka Improvement Proposals) that are important:
 
 - [KIP-32: Add timestamps to Kafka message](https://cwiki.apache.org/confluence/display/KAFKA/KIP-32+-+Add+timestamps+to+Kafka+message)
@@ -39,7 +40,8 @@ KIPs (Kafka Improvement Proposals) that are important:
 - [KIP-98: Exactly Once Delivery and Transactional Messaging](https://cwiki.apache.org/confluence/display/KAFKA/KIP-98+-+Exactly+Once+Delivery+and+Transactional+Messaging)
 - [KIP-482: The Kafka Protocol should Support Optional Tagged Fields](https://cwiki.apache.org/confluence/display/KAFKA/KIP-482%3A+The+Kafka+Protocol+should+Support+Optional+Tagged+Fields)
 
-Other stuff:
+## Related
+Related information that is indirectly part of the protocol (or our interpretation of it):
 
 - [Exponential Backoff And Jitter](https://aws.amazon.com/blogs/architecture/exponential-backoff-and-jitter/)
 - [Java CRC32C](https://docs.oracle.com/javase/9/docs/api/java/util/zip/CRC32C.html)
